@@ -4,23 +4,11 @@
 
 <img src="assets/title-about-v2.svg?v=5" width="100%" alt="About me" />
 
-I’m a student at CMKL University, into cybersecurity, networks, cloud, and systems. I make things to understand them better, then put the interesting ones here.
+I’m a student at CMKL University, into cybersecurity, networks, cloud, and systems. I like getting hands-on and seeing how things work.
 
 <img src="assets/title-focus-v2.svg?v=5" width="100%" alt="Current direction" />
 
 <img src="assets/focus-panel-v2.svg?v=8" width="100%" alt="Three areas I’m exploring: network traffic and authentication; cloud infrastructure, identity, monitoring, and Azure; systems, rootkits, and cybersecurity hardware." />
-
-<img src="assets/title-work-v2.svg?v=5" width="100%" alt="Selected projects" />
-
-<a href="https://github.com/AllainDasantad/netsniff">
-  <img src="assets/project-netsniff-v2.svg?v=6" width="100%" alt="NetSniff, a desktop packet analyzer I’m building to explore network traffic. Made with TypeScript, React, Rust, and Tauri." />
-</a>
-
-<p align="center">
-  <a href="https://github.com/AllainDasantad/netsniff"><strong>Take a look at NetSniff ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/AllainDasantad?tab=repositories">More projects ↗</a>
-</p>
 
 <img src="assets/title-toolkit-v2.svg?v=5" width="100%" alt="Toolkit" />
 
