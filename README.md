@@ -10,8 +10,6 @@
 
 <img src="assets/title-about-v2.svg?v=8" width="100%" alt="01 About me" />
 
-I’m a student at CMKL University, into cybersecurity, networks, cloud, and systems. I like getting hands-on and seeing how things work.
-
 <img src="assets/title-focus-v2.svg?v=8" width="100%" alt="02 Current direction" />
 
 <img src="assets/focus-panel-v2.svg?v=11" width="100%" alt="Three areas I’m exploring: network traffic and authentication; cloud infrastructure, identity, monitoring, and Azure; systems, rootkits, and cybersecurity hardware." />
